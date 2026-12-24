@@ -162,8 +162,8 @@ h2 {
 .project-details .project-funding {
   display: block;
   margin-top: 6px;
-  color: #000;
-  font-size: 19px;
+  color: var(--muted);
+  font-size: 15px;
 }
 
 .project-details .coauthors {
